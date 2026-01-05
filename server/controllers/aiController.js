@@ -3,13 +3,13 @@ import { clerkClient } from "@clerk/express";
 import sql from "../configs/db.js";
 import { v2 as cloudinary } from "cloudinary";
 import fs from "fs";
-// import { createRequire } from "module";
+import { createRequire } from "module";
 import axios from "axios";
-import pdfParse from "pdf-parse";
+// import pdfParse from "pdf-parse";
 import FormData from "form-data";
 
-// const require = createRequire(import.meta.url);
-// const pdfModule = require("pdf-parse");
+const require = createRequire(import.meta.url);
+const pdfModule = require("pdf-parse");
 // const pdf = typeof pdfModule === "function" ? pdfModule : pdfModule.default;
 
 // ✅ Initialize Gemini
